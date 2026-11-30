@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796045270441,
+  "lastUpdate": 1796053318567,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -26459,6 +26459,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 119830,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "1c993a0b938d199005b549164a06c85933efb5f6",
+          "message": "chore(deps): update alloy + revm to v2.6.1 (#1967)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Ana Perez Ghiglia <aghiglia@manas.tech>",
+          "timestamp": "2026-11-30T13:21:42Z",
+          "tree_id": "19222c3f44c1bc1522722d2a2fabc2e53ff55b54",
+          "url": "https://github.com/NomicFoundation/edr/commit/1c993a0b938d199005b549164a06c85933efb5f6"
+        },
+        "date": 1796053317800,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10148765,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7911,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 82536,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7428,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 9974550,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 123659,
             "unit": "us"
           }
         ]
