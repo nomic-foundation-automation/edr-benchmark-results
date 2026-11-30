@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795787010853,
+  "lastUpdate": 1796045270441,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -26405,6 +26405,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 122496,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "388f078542203b2909b206f1e85ab62d28f33508",
+          "message": "chore(deps): update dependency renovate to v44.257.9 (#1968)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-11-30T12:48:27Z",
+          "tree_id": "7d5e2fb7115035de188635131dcbe769d0ca0a69",
+          "url": "https://github.com/NomicFoundation/edr/commit/388f078542203b2909b206f1e85ab62d28f33508"
+        },
+        "date": 1796045269655,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10183971,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7889,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 79246,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7448,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 9950939,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 119830,
             "unit": "us"
           }
         ]
