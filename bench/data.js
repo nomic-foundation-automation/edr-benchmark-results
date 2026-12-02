@@ -1,72 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796215907467,
+  "lastUpdate": 1796225079654,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
-      {
-        "commit": {
-          "author": {
-            "email": "Wodann@users.noreply.github.com",
-            "name": "Wodann",
-            "username": "Wodann"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "9a0dbc0c20f1fe8148e93beb21a2be4a0e4cd27f",
-          "message": "revert: remove the Amsterdam hardfork activation on Hoodi (#1888)",
-          "timestamp": "2026-10-23T18:18:39Z",
-          "tree_id": "f0c3a5e4e67a364405257ccb6541e6f47f0502bd",
-          "url": "https://github.com/NomicFoundation/edr/commit/9a0dbc0c20f1fe8148e93beb21a2be4a0e4cd27f"
-        },
-        "date": 1792785142798,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "All Scenarios",
-            "value": 176104.70171,
-            "unit": "ms"
-          },
-          {
-            "name": "neptune-mutual-blue-protocol_8db6480",
-            "value": 20939.412592999997,
-            "unit": "ms"
-          },
-          {
-            "name": "openzeppelin-contracts_0a5fba7a",
-            "value": 9824.645392999999,
-            "unit": "ms"
-          },
-          {
-            "name": "rocketpool_6a9dbfd8",
-            "value": 10812.573252,
-            "unit": "ms"
-          },
-          {
-            "name": "safe-contracts_914d0f8",
-            "value": 604.1630310000002,
-            "unit": "ms"
-          },
-          {
-            "name": "seaport_585b2ef8",
-            "value": 5028.948942999999,
-            "unit": "ms"
-          },
-          {
-            "name": "synthetix_9a3a109f",
-            "value": 124898.729535,
-            "unit": "ms"
-          },
-          {
-            "name": "uniswap-v3-core_d8b1c63",
-            "value": 3996.228963,
-            "unit": "ms"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -3199,6 +3135,70 @@ window.BENCHMARK_DATA = {
           {
             "name": "uniswap-v3-core_d8b1c63",
             "value": 3328.1518340000002,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "ikun3.1415927@gmail.com",
+            "name": "imitater-dou",
+            "username": "imitater-dou"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e90e6951b0090ab66fe9fe7e5c94d5b05ff5c94c",
+          "message": "docs: fix dev-tool binary name and testdata suite links (#1908)\n\nSigned-off-by: ADou <ikun3.1415927@gmail.com>\nCo-authored-by: Ana Perez Ghiglia <aghiglia@manas.tech>",
+          "timestamp": "2026-12-02T14:46:38Z",
+          "tree_id": "d9a931de7d9a841d3c021c055e2f7d7c9d1be932",
+          "url": "https://github.com/NomicFoundation/edr/commit/e90e6951b0090ab66fe9fe7e5c94d5b05ff5c94c"
+        },
+        "date": 1796225078834,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "All Scenarios",
+            "value": 161601.809231,
+            "unit": "ms"
+          },
+          {
+            "name": "neptune-mutual-blue-protocol_8db6480",
+            "value": 18854.782897999998,
+            "unit": "ms"
+          },
+          {
+            "name": "openzeppelin-contracts_0a5fba7a",
+            "value": 8173.045016000001,
+            "unit": "ms"
+          },
+          {
+            "name": "rocketpool_6a9dbfd8",
+            "value": 9883.397882,
+            "unit": "ms"
+          },
+          {
+            "name": "safe-contracts_914d0f8",
+            "value": 586.6670110000001,
+            "unit": "ms"
+          },
+          {
+            "name": "seaport_585b2ef8",
+            "value": 4097.983113,
+            "unit": "ms"
+          },
+          {
+            "name": "synthetix_9a3a109f",
+            "value": 116672.711305,
+            "unit": "ms"
+          },
+          {
+            "name": "uniswap-v3-core_d8b1c63",
+            "value": 3333.222006,
             "unit": "ms"
           }
         ]
