@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796053318567,
+  "lastUpdate": 1796205186787,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -26513,6 +26513,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 123659,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "9aebf7a5ebe37b6570475c1b136f9aa66271ccaa",
+          "message": "chore(deps): update dependency pnpm to v11.29.0 (#1966)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-02T08:53:18Z",
+          "tree_id": "cd205d2d6377e735b1982b2832cead2a45568046",
+          "url": "https://github.com/NomicFoundation/edr/commit/9aebf7a5ebe37b6570475c1b136f9aa66271ccaa"
+        },
+        "date": 1796205185944,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 9865447,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7804,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 77636,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7357,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 9822255,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 121176,
             "unit": "us"
           }
         ]
