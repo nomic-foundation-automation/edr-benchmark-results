@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796214781130,
+  "lastUpdate": 1796223976425,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -26675,6 +26675,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 123547,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "ikun3.1415927@gmail.com",
+            "name": "imitater-dou",
+            "username": "imitater-dou"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e90e6951b0090ab66fe9fe7e5c94d5b05ff5c94c",
+          "message": "docs: fix dev-tool binary name and testdata suite links (#1908)\n\nSigned-off-by: ADou <ikun3.1415927@gmail.com>\nCo-authored-by: Ana Perez Ghiglia <aghiglia@manas.tech>",
+          "timestamp": "2026-12-02T14:46:38Z",
+          "tree_id": "d9a931de7d9a841d3c021c055e2f7d7c9d1be932",
+          "url": "https://github.com/NomicFoundation/edr/commit/e90e6951b0090ab66fe9fe7e5c94d5b05ff5c94c"
+        },
+        "date": 1796223975506,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10171871,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7784,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 85612,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7389,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10117045,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 140573,
             "unit": "us"
           }
         ]
