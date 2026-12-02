@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796205186787,
+  "lastUpdate": 1796212370136,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -26567,6 +26567,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 121176,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "b20566960a141824faed1cdb276bbe73f07309b6",
+          "message": "chore(deps): update rust crate url to v2.5.9 [security] (#1959)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-02T09:29:40Z",
+          "tree_id": "a3609f30094c923adba0042e44353271de4ff44e",
+          "url": "https://github.com/NomicFoundation/edr/commit/b20566960a141824faed1cdb276bbe73f07309b6"
+        },
+        "date": 1796212369333,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10633597,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7731,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 78061,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7437,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10469341,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 123089,
             "unit": "us"
           }
         ]
