@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796212370136,
+  "lastUpdate": 1796214781130,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -26621,6 +26621,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 123089,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "71b410d9e51c30eeffc42d7359d7cfcb4f903528",
+          "message": "fix(deps): update rust crate lru to 0.19.0 (#1957)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-02T11:29:10Z",
+          "tree_id": "d23abe6af0f9664499f4d4bff8f620705a974d2b",
+          "url": "https://github.com/NomicFoundation/edr/commit/71b410d9e51c30eeffc42d7359d7cfcb4f903528"
+        },
+        "date": 1796214780380,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10580075,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7851,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 77864,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7444,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10182135,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 123547,
             "unit": "us"
           }
         ]
