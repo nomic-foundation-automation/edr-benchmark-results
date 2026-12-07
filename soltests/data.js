@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796642985475,
+  "lastUpdate": 1796648448273,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -26945,6 +26945,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 120950,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "db8cb870c19e094b659ae299e8bb7ebb0461d189",
+          "message": "chore(deps): update napi-rs (#1984)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-07T11:43:27Z",
+          "tree_id": "2fda0db6aed0652927fdbe770ae991e13ce7b6c0",
+          "url": "https://github.com/NomicFoundation/edr/commit/db8cb870c19e094b659ae299e8bb7ebb0461d189"
+        },
+        "date": 1796648447423,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10498591,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7706,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 78174,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7270,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10251458,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 122349,
             "unit": "us"
           }
         ]
