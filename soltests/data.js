@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796395977537,
+  "lastUpdate": 1796640644848,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -26837,6 +26837,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 124973,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "37712236+popescuoctavian@users.noreply.github.com",
+            "name": "Octavian Popescu",
+            "username": "popescuoctavian"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "5b3d549393ebaf9f2460dc826eb4815312d48064",
+          "message": "fix(coverage): support Solidity 0.9 in coverage library (#1974)",
+          "timestamp": "2026-12-07T10:25:17Z",
+          "tree_id": "ba7bb4dfd7ee9d28f4cfc2910ed6a3c5c50af200",
+          "url": "https://github.com/NomicFoundation/edr/commit/5b3d549393ebaf9f2460dc826eb4815312d48064"
+        },
+        "date": 1796640644053,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 11155589,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7748,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 84670,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7348,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10429620,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 111626,
             "unit": "us"
           }
         ]
