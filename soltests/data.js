@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796752602898,
+  "lastUpdate": 1796911353583,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -27215,6 +27215,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 122002,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "aghiglia@manas.tech",
+            "name": "Ana Perez Ghiglia",
+            "username": "anaPerezGhiglia"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ae9bfe5f11fc291dde88f3ac4b2c3c8ba1fe6904",
+          "message": "refactor: add `edr_protocol` crate for Ethereum protocol rules  (#1973)",
+          "timestamp": "2026-12-10T13:17:18Z",
+          "tree_id": "1b50b310c6e6249d6fbc99be6d5485d2741f1db1",
+          "url": "https://github.com/NomicFoundation/edr/commit/ae9bfe5f11fc291dde88f3ac4b2c3c8ba1fe6904"
+        },
+        "date": 1796911352740,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10050369,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7583,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 86361,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7238,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10008895,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 125650,
             "unit": "us"
           }
         ]
