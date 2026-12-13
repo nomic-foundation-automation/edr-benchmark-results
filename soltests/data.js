@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796911353583,
+  "lastUpdate": 1797174047465,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -27269,6 +27269,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 125650,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "a78235f8ae244633b455ef8ad657c68bd303ccd5",
+          "message": "chore(deps): update cargo minor/patch (#1993)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-13T14:31:01Z",
+          "tree_id": "ec458aaced51a81bfb594c528f2710c9a03f77eb",
+          "url": "https://github.com/NomicFoundation/edr/commit/a78235f8ae244633b455ef8ad657c68bd303ccd5"
+        },
+        "date": 1797174046645,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10015699,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7631,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 85411,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7288,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 9575518,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 119727,
             "unit": "us"
           }
         ]
