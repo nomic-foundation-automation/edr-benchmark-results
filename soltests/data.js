@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797250829418,
+  "lastUpdate": 1797261803402,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -27485,6 +27485,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 118598,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2efdf036b6dc5402a6b1e1d243216f392b2587e8",
+          "message": "fix(deps): update rust crate mimalloc-safe to 0.2.0 (#1998)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T14:43:49Z",
+          "tree_id": "1e86321fab66d47a7a9ed74b0d797b87163c0b37",
+          "url": "https://github.com/NomicFoundation/edr/commit/2efdf036b6dc5402a6b1e1d243216f392b2587e8"
+        },
+        "date": 1797261802564,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 9882803,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7661,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 80739,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7308,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 9962484,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 138706,
             "unit": "us"
           }
         ]
