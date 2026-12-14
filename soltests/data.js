@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797182797555,
+  "lastUpdate": 1797244669906,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -27377,6 +27377,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 121970,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "be17f5d171a54dc157c974acb70119ebb94a486b",
+          "message": "chore(deps): update dependency syncpack to v15.5.0 (#2001)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T10:18:31Z",
+          "tree_id": "e794881ec9a7d8ae0ad61b56a0ab06ce8b992d43",
+          "url": "https://github.com/NomicFoundation/edr/commit/be17f5d171a54dc157c974acb70119ebb94a486b"
+        },
+        "date": 1797244669086,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10922446,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7648,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 85699,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7257,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10691838,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 117678,
             "unit": "us"
           }
         ]
