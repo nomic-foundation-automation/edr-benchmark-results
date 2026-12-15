@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797261803402,
+  "lastUpdate": 1797352130617,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -27539,6 +27539,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 138706,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f8d2821e1993fced2856acd6cc8442fe302a0864",
+          "message": "chore(deps): update rust to v1.100.1 (#1997)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Ana Perez Ghiglia <aghiglia@manas.tech>",
+          "timestamp": "2026-12-15T14:51:56Z",
+          "tree_id": "d40071ad248265f0f62245000cf5ea90f3bd5f56",
+          "url": "https://github.com/NomicFoundation/edr/commit/f8d2821e1993fced2856acd6cc8442fe302a0864"
+        },
+        "date": 1797352129799,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10039877,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7791,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 81344,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7318,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10120357,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 141994,
             "unit": "us"
           }
         ]
