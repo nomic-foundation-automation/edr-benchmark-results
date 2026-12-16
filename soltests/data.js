@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797414229880,
+  "lastUpdate": 1797419251593,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -27647,6 +27647,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 141844,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "aghiglia@manas.tech",
+            "name": "Ana Perez Ghiglia",
+            "username": "anaPerezGhiglia"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b11c45c9ccccb82e6221bd89414c73b8b1633cf0",
+          "message": "chore: add request-validation requirements and tests (#1976)\n\nCo-authored-by: Wodann <Wodann@users.noreply.github.com>",
+          "timestamp": "2026-12-16T09:23:59Z",
+          "tree_id": "c2dc215910d8a9ef74c3c191b53182b10e9fdd6b",
+          "url": "https://github.com/NomicFoundation/edr/commit/b11c45c9ccccb82e6221bd89414c73b8b1633cf0"
+        },
+        "date": 1797419250745,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10299757,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7888,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 86033,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7631,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10314496,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 141103,
             "unit": "us"
           }
         ]
