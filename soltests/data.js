@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797352130617,
+  "lastUpdate": 1797414229880,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -27593,6 +27593,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 141994,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "aghiglia@manas.tech",
+            "name": "Ana Perez Ghiglia",
+            "username": "anaPerezGhiglia"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "ec75d6936dea5c9cc99524daae132d227cf3bc5b",
+          "message": "chore: remove unused `edr_tracing` crate (#2002)",
+          "timestamp": "2026-12-16T09:19:13Z",
+          "tree_id": "20afb34f667b45b667741eecb0ab808a7aebd4e4",
+          "url": "https://github.com/NomicFoundation/edr/commit/ec75d6936dea5c9cc99524daae132d227cf3bc5b"
+        },
+        "date": 1797414229018,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10652742,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7877,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 88628,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7523,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 9987617,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 141844,
             "unit": "us"
           }
         ]
