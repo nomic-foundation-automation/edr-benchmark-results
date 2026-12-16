@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797419251593,
+  "lastUpdate": 1797433434878,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -27701,6 +27701,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 141103,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "aghiglia@manas.tech",
+            "name": "Ana Perez Ghiglia",
+            "username": "anaPerezGhiglia"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8fc1f83854bdc39e3edbe5b71596289133c1bf6d",
+          "message": "fix(op): update configs - remove lyra chain (#2004)",
+          "timestamp": "2026-12-16T14:23:00Z",
+          "tree_id": "d729df126567efa221c19462f86f4e1b09299a93",
+          "url": "https://github.com/NomicFoundation/edr/commit/8fc1f83854bdc39e3edbe5b71596289133c1bf6d"
+        },
+        "date": 1797433433942,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10732087,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7631,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 78313,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7329,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10218532,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 139729,
             "unit": "us"
           }
         ]
