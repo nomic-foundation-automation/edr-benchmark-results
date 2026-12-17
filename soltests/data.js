@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797433434878,
+  "lastUpdate": 1797507555499,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -27755,6 +27755,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 139729,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "expertdefiprotocol@gmail.com",
+            "name": "expertdefi.eth",
+            "username": "CryptoAstuce"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5ffc96531a4ba37ece3a0930606ed9c6c498f0d0",
+          "message": "fix: request the fork part of eth_feeHistory up to the fork block (#1969)\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: Octavian Popescu <37712236+popescuoctavian@users.noreply.github.com>",
+          "timestamp": "2026-12-17T10:58:38Z",
+          "tree_id": "17e822f7c1f1f22d631bef6a198b73d77ae4a446",
+          "url": "https://github.com/NomicFoundation/edr/commit/5ffc96531a4ba37ece3a0930606ed9c6c498f0d0"
+        },
+        "date": 1797507554677,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10641716,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7710,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 86831,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7293,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10354787,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 143581,
             "unit": "us"
           }
         ]
