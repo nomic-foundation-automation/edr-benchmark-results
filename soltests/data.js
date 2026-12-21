@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797886825674,
+  "lastUpdate": 1797890898978,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -27971,6 +27971,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 152213,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "40461aec336f7f18bc16957a008f4a62eef83f62",
+          "message": "chore(deps): update npm minor/patch (#2008)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Octavian Popescu <37712236+popescuoctavian@users.noreply.github.com>",
+          "timestamp": "2026-12-21T21:45:36Z",
+          "tree_id": "845040ca026739c7b4a0a038bab41e1b14578e1f",
+          "url": "https://github.com/NomicFoundation/edr/commit/40461aec336f7f18bc16957a008f4a62eef83f62"
+        },
+        "date": 1797890898075,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10454268,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7666,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 85760,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7235,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10659779,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 143835,
             "unit": "us"
           }
         ]
