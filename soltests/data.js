@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797507555499,
+  "lastUpdate": 1797845387680,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -27809,6 +27809,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 143581,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "15616978826ecb805b4fb577eba63e9a5fd00b19",
+          "message": "chore(deps): update dependency pnpm to v11.29.1 (#2007)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-21T08:46:02Z",
+          "tree_id": "c58220c1870fe7af1954820e6cba7552d93e0cc0",
+          "url": "https://github.com/NomicFoundation/edr/commit/15616978826ecb805b4fb577eba63e9a5fd00b19"
+        },
+        "date": 1797845386853,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10581511,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7602,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 86991,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7195,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10169424,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 141706,
             "unit": "us"
           }
         ]
