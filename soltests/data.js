@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797849023679,
+  "lastUpdate": 1797886825674,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -27917,6 +27917,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 138583,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "121d978387717a8f61d0db9f8dca133714f34209",
+          "message": "fix(deps): update rust crate object to 0.41 (#1999)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-21T20:35:39Z",
+          "tree_id": "dc5d306b149072d41b0fc7fb942d021c275d0e93",
+          "url": "https://github.com/NomicFoundation/edr/commit/121d978387717a8f61d0db9f8dca133714f34209"
+        },
+        "date": 1797886824770,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 11077597,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7699,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 78494,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7324,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10772464,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 152213,
             "unit": "us"
           }
         ]
