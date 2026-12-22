@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797890898978,
+  "lastUpdate": 1797959284658,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -28025,6 +28025,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 143835,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "37712236+popescuoctavian@users.noreply.github.com",
+            "name": "Octavian Popescu",
+            "username": "popescuoctavian"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "973779c476adb65d314066800cef08233ae40235",
+          "message": "ci: cross-compile the x86_64 macOS build on the arm64 runner (#2010)\n\nCo-authored-by: Ana Perez Ghiglia <aghiglia@manas.tech>",
+          "timestamp": "2026-12-22T16:04:19Z",
+          "tree_id": "65ee46b7e8beb2755c6bbf9d0da303acdfe21141",
+          "url": "https://github.com/NomicFoundation/edr/commit/973779c476adb65d314066800cef08233ae40235"
+        },
+        "date": 1797959283766,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10829225,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7750,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 85917,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7311,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10829199,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 172990,
             "unit": "us"
           }
         ]
