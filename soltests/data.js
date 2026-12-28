@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798456743158,
+  "lastUpdate": 1798479073080,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -28241,6 +28241,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 153458,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "37712236+popescuoctavian@users.noreply.github.com",
+            "name": "Octavian Popescu",
+            "username": "popescuoctavian"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d7be400c8712f2b80cbc5e95dd75213db112b5cd",
+          "message": "ci: remove the unused Hardhat regression tests workflow (#2019)",
+          "timestamp": "2026-12-28T17:06:50Z",
+          "tree_id": "4d645e38c66e90350cc87f702934d5a39c8c98b4",
+          "url": "https://github.com/NomicFoundation/edr/commit/d7be400c8712f2b80cbc5e95dd75213db112b5cd"
+        },
+        "date": 1798479072220,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 11147303,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7919,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 79825,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7547,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 11101368,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 139240,
             "unit": "us"
           }
         ]
