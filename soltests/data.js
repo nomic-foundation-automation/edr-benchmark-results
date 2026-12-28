@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798454732296,
+  "lastUpdate": 1798456743158,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -28187,6 +28187,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 154551,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "546f06842a4c2d7e46396db545a51d430d0bb617",
+          "message": "chore(deps): update napi-rs (#2018)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Octavian Popescu <37712236+popescuoctavian@users.noreply.github.com>",
+          "timestamp": "2026-12-28T10:17:39Z",
+          "tree_id": "bdbdfda8b957f0a8b9bc0e5fcf0654dde954b97e",
+          "url": "https://github.com/NomicFoundation/edr/commit/546f06842a4c2d7e46396db545a51d430d0bb617"
+        },
+        "date": 1798456742304,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 11128813,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7672,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 80955,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7286,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 11034132,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 153458,
             "unit": "us"
           }
         ]
