@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798479073080,
+  "lastUpdate": 1798540261866,
   "repoUrl": "https://github.com/NomicFoundation/edr",
   "entries": {
     "Benchmark": [
@@ -28295,6 +28295,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "StdUtilsForkTest",
             "value": 139240,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1147962e6bbb9f6564ac6e4558ff94a4abba85aa",
+          "message": "chore(deps): update github-actions (#1995)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Octavian Popescu <37712236+popescuoctavian@users.noreply.github.com>",
+          "timestamp": "2026-12-29T09:47:33Z",
+          "tree_id": "be1f0523ffbf08077a67b4e59acd0ec871bf0baa",
+          "url": "https://github.com/NomicFoundation/edr/commit/1147962e6bbb9f6564ac6e4558ff94a4abba85aa"
+        },
+        "date": 1798540261014,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Total",
+            "value": 10688450,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsForkTest",
+            "value": 7656,
+            "unit": "us"
+          },
+          {
+            "name": "StdCheatsTest",
+            "value": 87871,
+            "unit": "us"
+          },
+          {
+            "name": "StdMathTest",
+            "value": 7317,
+            "unit": "us"
+          },
+          {
+            "name": "StdStorageTest",
+            "value": 10750447,
+            "unit": "us"
+          },
+          {
+            "name": "StdUtilsForkTest",
+            "value": 143798,
             "unit": "us"
           }
         ]
